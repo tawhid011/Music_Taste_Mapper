@@ -1,6 +1,6 @@
 # Music Taste Mapper: Mapping Hidden Music Personalities
 
-A data mining project (**CSE477 Data Mining, Group 6**) that uses Spotify's audio features to discover natural "music personalities", test whether genre labels match how songs actually sound, and ask whether sound alone can predict popularity.
+A data mining project that uses Spotify's audio features to discover natural "music personalities", test whether genre labels match how songs actually sound, and ask whether sound alone can predict popularity.
 
 ## Research questions
 
