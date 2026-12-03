@@ -1,0 +1,24 @@
+Antecedent,Consequent,support,confidence,lift
+Quiet_Track,Low_Energy,0.0898,0.7896,4.9014
+Low_Energy,High_Acousticness,0.1324,0.822,3.464
+Quiet_Track,High_Acousticness,0.0868,0.7635,3.2172
+Electronic_NonAcoustic + Fast_Tempo + High_Loudness,High_Energy,0.086,0.8974,2.2621
+Electronic_NonAcoustic + High_Loudness,High_Energy,0.1959,0.8593,2.1661
+Fast_Tempo + High_Loudness,Electronic_NonAcoustic + High_Energy,0.086,0.6064,2.1654
+Electronic_NonAcoustic + Fast_Tempo + High_Energy,High_Loudness,0.086,0.7474,2.0553
+Fast_Tempo + High_Energy,High_Loudness,0.1137,0.7376,2.0283
+Fast_Tempo + High_Loudness,High_Energy,0.1137,0.8021,2.0219
+Happy_Valence + High_Loudness,High_Energy,0.0945,0.7733,1.9493
+Electronic_NonAcoustic + High_Energy,High_Loudness,0.1959,0.6996,1.924
+Electronic_NonAcoustic + Fast_Tempo,High_Energy,0.1151,0.759,1.9133
+High_Loudness,High_Energy,0.2712,0.7459,1.8802
+High_Energy,High_Loudness,0.2712,0.6837,1.8802
+Happy_Valence + High_Energy,High_Loudness,0.0945,0.6826,1.8772
+Fast_Tempo + High_Energy + High_Loudness,Electronic_NonAcoustic,0.086,0.7561,1.83
+Fast_Tempo + High_Energy,Electronic_NonAcoustic,0.1151,0.7462,1.806
+High_Energy + High_Loudness,Electronic_NonAcoustic,0.1959,0.7224,1.7486
+Electronic_NonAcoustic + Fast_Tempo,High_Loudness,0.0958,0.6321,1.7383
+Electronic_NonAcoustic,High_Energy,0.2801,0.6779,1.7088
+High_Energy,Electronic_NonAcoustic,0.2801,0.706,1.7088
+Fast_Tempo + High_Loudness,Electronic_NonAcoustic,0.0958,0.6758,1.6357
+High_Loudness,Electronic_NonAcoustic,0.228,0.6271,1.5178

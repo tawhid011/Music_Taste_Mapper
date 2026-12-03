@@ -1,0 +1,6 @@
+Finding #,Research Area,Headline Finding,Quantitative Evidence
+Discovery 1,EDA & Dimensionality (PCA),Strong Acoustic Collinearity Enables Dimensionality Reduction,Energy & Loudness correlate at r = 0.76; Energy & Acousticness at r = -0.74. PCA captures >80% variance in 5-6 components.
+Discovery 2,Unsupervised Clustering (RQ1),Four Natural 'Music Personalities' Emerge Without Labels,"k-Means (k=4) partitions all 89,583 unique tracks into High-Energy Electronic, Upbeat Rhythmic, Chill Acoustic, and Instrumental clusters."
+Discovery 3,Genres vs. Sound (RQ2),Spotify Genre Tags Cross Multiple Sound Personalities,"Cross-tabulation shows genres like 'pop' and 'rock' spread across multiple clusters, while 'acoustic' and 'classical' overlap sonically."
+Discovery 4,Outlier Detection (DBSCAN),DBSCAN Isolates Experimental & Live Tracks as Noise,"Unlike k-Means (0 outliers), DBSCAN isolates dense core styles and flags experimental, heavy-speech, or live tracks as cluster -1."
+Discovery 5,Popularity & Rules (RQ3 & RQ4),"Audio Rules Govern Sound Structure, Not Commercial Fame","Top rule 'Quiet_Track -> Low_Energy' achieves Lift = 4.90x, whereas popularity correlation is near zero (r = 0.01) and max ROC-AUC = 0.628."

@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Gaussian Naïve Bayes,0.7573,0.3792,0.0403,0.0729,0.6116
+Decision Tree (Standard),0.7652,0.6481,0.0165,0.0322,0.6264
+Decision Tree (Balanced),0.5369,0.2962,0.6959,0.4156,0.6277
