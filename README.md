@@ -68,7 +68,7 @@ All ten figures are in `Project/results/figures/`.
 ## Repository structure
 
 ```
-Group6_Music_Taste_Mapper.ipynb   full analysis, run top to bottom
+Music_Taste_Mapper.ipynb   full analysis, run top to bottom
 dataset.csv                       raw Spotify tracks dataset
 Project/
   data/original/                  raw data
@@ -77,7 +77,7 @@ Project/
   results/tables/                 EDA statistics, cluster profiles,
                                   classification results, association rules,
                                   five major discoveries (CSV)
-Group6_Music_Taste_Mapper_Complete.zip   packaged copy of the project
+Music_Taste_Mapper_Complete.zip   packaged copy of the project
 ```
 
 ## Run it yourself
@@ -86,7 +86,7 @@ Group6_Music_Taste_Mapper_Complete.zip   packaged copy of the project
 git clone https://github.com/tawhid011/Music_Taste_Mapper.git
 cd Music_Taste_Mapper
 pip install pandas numpy matplotlib seaborn scikit-learn mlxtend jupyter
-jupyter notebook Group6_Music_Taste_Mapper.ipynb
+jupyter notebook Music_Taste_Mapper.ipynb
 ```
 
 Run the cells in order. The notebook recreates the `Project/` folders, figures and tables.
@@ -95,6 +95,6 @@ Run the cells in order. The notebook recreates the `Project/` folders, figures a
 
 Python · pandas · NumPy · scikit-learn · mlxtend · matplotlib · seaborn
 
-## Team
+## Author
 
-CSE477 Data Mining, Group 6. Repository owner: [@tawhid011](https://github.com/tawhid011).
+[@tawhid011](https://github.com/tawhid011)
